@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "855635306310",
+    "project_id": "authproject27july2026",
+    "storage_bucket": "authproject27july2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855635306310:android:708b2228560cd04c0da747",
+        "android_client_info": {
+          "package_name": "com.example.auth_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzB7N0rSQtFvwjb-jfiFHNlDl7GL5vxYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
